@@ -364,3 +364,21 @@ body.light .qbtns .btn:disabled{opacity:.4}
 .pc .langs .btn{flex:1 1 0;min-width:0;padding:0 6px;font-size:13.5px;flex-direction:column;gap:1px;line-height:1.15}
 .btn.soon{opacity:.45;cursor:default;pointer-events:none}
 .btn.soon small{font-size:10.5px;font-weight:400}
+
+/* ── 에센시아 어린이 합창단 (2026-12-20) ── */
+.emblem-row{display:flex;gap:28px;align-items:center}
+.emblem-row h2{margin-top:0}
+.emblem{width:150px;height:auto;flex:0 0 auto}
+@media (max-width:640px){.emblem-row{flex-direction:column;align-items:flex-start;gap:14px}.emblem{width:110px}}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(170px,100%),1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:3px;margin-top:30px}
+.facts > div{background:var(--ink2);padding:16px 18px}
+.facts small{display:block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--fin);margin-bottom:4px}
+.facts b{font-weight:500}
+.numlist{counter-reset:n;list-style:none;padding:0;margin:0}
+.numlist li{counter-increment:n;padding:12px 0 12px 44px;border-bottom:1px solid var(--line);position:relative}
+.numlist li::before{content:counter(n,decimal-leading-zero);position:absolute;left:0;color:var(--fin);font-variant-numeric:tabular-nums}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;padding:16px 0;font-weight:500;min-height:44px}
+.faq details p{margin:0 0 16px;color:var(--dim)}
+#join .plabel{font-size:12.5px;color:var(--faint);margin-bottom:8px}
+#join .plabel span{margin-left:6px;font-size:11.5px}
