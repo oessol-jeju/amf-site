@@ -368,8 +368,8 @@ body.light .qbtns .btn:disabled{opacity:.4}
 /* ── 에센시아 어린이 합창단 (2026-12-20) ── */
 .emblem-row{display:flex;gap:28px;align-items:center}
 .emblem-row h2{margin-top:0}
-.emblem{width:150px;height:auto;flex:0 0 auto}
-@media (max-width:640px){.emblem-row{flex-direction:column;align-items:flex-start;gap:14px}.emblem{width:110px}}
+.emblem{width:168px;height:auto;flex:0 0 auto;box-sizing:border-box;background:#fff;padding:22px 20px;border-radius:6px;box-shadow:0 0 0 1px rgba(255,255,255,.08),0 10px 30px rgba(0,0,0,.35)}
+@media (max-width:640px){.emblem-row{flex-direction:column;align-items:flex-start;gap:16px}.emblem{width:128px;padding:16px 14px}}
 .facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(170px,100%),1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:3px;margin-top:30px}
 .facts > div{background:var(--ink2);padding:16px 18px}
 .facts small{display:block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--fin);margin-bottom:4px}
